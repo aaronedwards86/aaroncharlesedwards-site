@@ -11,6 +11,3 @@
 # Staging branch context
 [context.staging]
   publish = "."
-
-# Enable Netlify Identity for Decap CMS
-# (Identity + Git Gateway must also be enabled in Netlify dashboard)

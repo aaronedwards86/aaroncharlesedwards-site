@@ -14,6 +14,7 @@
     {{FAQ1_Q}} {{FAQ1_A}} ... {{FAQ3_Q}} {{FAQ3_A}}   FAQ pairs; answers 2-4 sentences, NO double quotes (shared by JSON-LD and HTML)
     {{HERO_IMG_SRC}}           hero.jpg or <name>.svg in the article directory
     {{HERO_ALT}}               descriptive alt text
+    {{HERO_WIDTH}} {{HERO_HEIGHT}}   real pixel size of the hero file (for an SVG, its viewBox width and height)
     {{BODY_HTML}}              article body: <p>, <h2>, <h3>, <blockquote>, <a> only
     {{SHARE_TITLE_ENCODED}}    URL-encoded headline for the X share link
     {{EMAIL_SUBJECT_ENCODED}}  URL-encoded short title for the mailto link
@@ -36,7 +37,7 @@
     <meta property="og:title" content="{{TITLE_TAG}}">
     <meta property="og:description" content="{{META_DESCRIPTION}}">
     <meta property="og:url" content="https://aaroncharlesedwards.com/insights/{{SLUG}}/">
-    <meta property="og:image" content="https://aaroncharlesedwards.com/aaron-headshot.jpg">
+    <meta property="og:image" content="https://aaroncharlesedwards.com/aaron-edwards-share.jpg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta property="og:site_name" content="Aaron Edwards">
@@ -47,7 +48,7 @@
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="{{TITLE_TAG}}">
     <meta name="twitter:description" content="{{META_DESCRIPTION}}">
-    <meta name="twitter:image" content="https://aaroncharlesedwards.com/aaron-headshot.jpg">
+    <meta name="twitter:image" content="https://aaroncharlesedwards.com/aaron-edwards-share.jpg">
 
     <script type="application/ld+json">
     {
@@ -67,7 +68,7 @@
         "datePublished": "{{ISO_DATE}}",
         "dateModified": "{{ISO_DATE}}",
         "description": "{{JSONLD_DESCRIPTION}}",
-        "image": "https://aaroncharlesedwards.com/aaron-headshot.jpg",
+        "image": "https://aaroncharlesedwards.com/aaron-edwards-share.jpg",
         "mainEntityOfPage": "https://aaroncharlesedwards.com/insights/{{SLUG}}/"
     }
     </script>
@@ -223,6 +224,7 @@
         }
         .post-hero img {
             width: 100%;
+            height: auto;
             border-radius: 8px;
             display: block;
         }
@@ -394,7 +396,7 @@
     </div>
 
     <div class="post-hero">
-        <img src="{{HERO_IMG_SRC}}" alt="{{HERO_ALT}}" loading="lazy">
+        <img src="{{HERO_IMG_SRC}}" alt="{{HERO_ALT}}" loading="lazy" width="{{HERO_WIDTH}}" height="{{HERO_HEIGHT}}">
     </div>
 
     <div class="post-body">
@@ -428,7 +430,7 @@
     </div>
 
     <div class="post-author">
-        <img src="/aaron-headshot.jpg" alt="Aaron Edwards">
+        <img src="/aaron-headshot-avatar.jpg" alt="Aaron Edwards" width="168" height="252" loading="lazy">
         <div>
             <div class="post-author-name">Aaron Edwards</div>
             <div class="post-author-bio">Founder &amp; CEO, The Charles Group. Forbes 30 Under 30 nominee. Five-time Inc. 5000. <a href="/#press">View press coverage &rarr;</a></div>
