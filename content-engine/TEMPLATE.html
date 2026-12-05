@@ -14,6 +14,7 @@
     {{FAQ1_Q}} {{FAQ1_A}} ... {{FAQ3_Q}} {{FAQ3_A}}   FAQ pairs; answers 2-4 sentences, NO double quotes (shared by JSON-LD and HTML)
     {{HERO_IMG_SRC}}           hero.jpg or <name>.svg in the article directory
     {{HERO_ALT}}               descriptive alt text
+    {{HERO_WIDTH}} {{HERO_HEIGHT}}   real pixel size of the hero file (for an SVG, its viewBox width and height)
     {{BODY_HTML}}              article body: <p>, <h2>, <h3>, <blockquote>, <a> only
     {{SHARE_TITLE_ENCODED}}    URL-encoded headline for the X share link
     {{EMAIL_SUBJECT_ENCODED}}  URL-encoded short title for the mailto link
@@ -223,6 +224,7 @@
         }
         .post-hero img {
             width: 100%;
+            height: auto;
             border-radius: 8px;
             display: block;
         }
@@ -394,7 +396,7 @@
     </div>
 
     <div class="post-hero">
-        <img src="{{HERO_IMG_SRC}}" alt="{{HERO_ALT}}" loading="lazy">
+        <img src="{{HERO_IMG_SRC}}" alt="{{HERO_ALT}}" loading="lazy" width="{{HERO_WIDTH}}" height="{{HERO_HEIGHT}}">
     </div>
 
     <div class="post-body">
