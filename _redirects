@@ -18,5 +18,9 @@
 # Retired staging copy of the site
 /_deploy/*                                   /                                             301
 
+# Retired Decap CMS admin panel
+/admin                                       /                                             301
+/admin/*                                     /                                             301
+
 # Force www to non-www
 https://www.aaroncharlesedwards.com/*        https://aaroncharlesedwards.com/:splat        301
