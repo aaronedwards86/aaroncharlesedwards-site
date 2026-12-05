@@ -15,5 +15,8 @@
 /services-harris/                            /                                             301
 /news-harris                                 /                                             301
 
+# Retired staging copy of the site
+/_deploy/*                                   /                                             301
+
 # Force www to non-www
 https://www.aaroncharlesedwards.com/*        https://aaroncharlesedwards.com/:splat        301
