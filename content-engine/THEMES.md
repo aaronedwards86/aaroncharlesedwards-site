@@ -50,7 +50,7 @@ Super Bowl advertising analysis (seasonal: February, ties to NY1 commentary).
 - The Charles Group: independent creative agency, founded 2011 in New York City by siblings
   Aaron Edwards (CEO) and Samantha Edwards (CCO). Offices: New York, Chicago, London.
 - Named after Charles Alfred Sealay, their great-grandfather, born and raised in St. Kitts.
-- Aaron: from Manchester, UK; ex-Barclays Capital; Forbes 30 Under 30 nominee (2018);
+- Aaron: from Manchester, UK; ex-Barclays Capital;
   guest lecturer at Columbia Business School and NYU; NY1 Spectrum News on-air commentator
   (Super Bowl ad analysis); LP in First Close (a fund of funds).
 - Model: Brandformance™ — brand marketing and performance marketing fused, consultative,
@@ -68,7 +68,6 @@ Super Bowl advertising analysis (seasonal: February, ties to NY1 commentary).
 | Source | URL |
 |---|---|
 | Founder Brew — The Sibling System feature | https://www.founderbrew.com/stories/the-sibling-system-behind-the-charles-groups-15-year-success |
-| Forbes profile | https://www.forbes.com/profile/aaron-edwards/ |
 | LBB — Sparking Growth with Reinvention | https://lbbonline.com/news/the-charles-group-meet-the-agency-sparking-growth-with-reinvention |
 | LBB — 5 Minutes with Samantha & Aaron | https://lbbonline.com/news/5-minutes-with-samantha-aaron-edwards |
 | Campaign US — Dunleavy GMD announcement | https://www.campaignlive.com/article/exclusive-charles-group-names-john-dunleavy-global-managing-director/1934870 |

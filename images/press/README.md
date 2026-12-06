@@ -8,7 +8,6 @@ and light up automatically as soon as the file lands here — no HTML changes ne
 
 | File | Card | Suggested source |
 |---|---|---|
-| `forbes.jpg` | Forbes — 30 Under 30 (hero grid) | Screenshot of the Forbes profile page |
 | `lbb-reinvention.jpg` | LBB Online — Sparking Growth with Reinvention (hero grid) | Screenshot or the article's lead image |
 | `founderbrew.jpg` | Founder Brew — The Sibling System (hero grid) | Screenshot or the story's lead photo |
 | `cocainenomics.jpg` | D&AD / Webby — Cocainenomics (hero grid) | Campaign still (TCG owns these) |
